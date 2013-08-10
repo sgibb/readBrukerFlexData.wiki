@@ -37,7 +37,7 @@ tof <- as.double(metaData$timeDelay + ((0:(metaData$number-1)) * metaData$timeDe
 Here we use the equation described in [Titulaer et al 2006](http://www.ncbi.nlm.nih.gov/pubmed/16953879); see implementation: https://github.com/sgibb/readBrukerFlexData/blob/master/R/tof2mass-functions.R
 
 ## HPC mass calculation
-Bruker Daltonics doesn't explain how their **H**igh **P**recision **C**alibration works. All formula are results of *trial and error* and partly based on [Gobom et al 2002](http://www.ncbi.nlm.nih.gov/pubmed/12175185). HPC is a high order polynomial calibration (`c0 + c1*mass + c2*mass^2 + ... + cn*mass^n`). In the *acqu* file is a you find e.g. the following string:
+Bruker Daltonics doesn't explain how their **H**igh **P**recision **C**alibration works. All formula are results of *trial and error* and partly based on [Gobom et al 2002](http://www.ncbi.nlm.nih.gov/pubmed/12175185). HPC is a high order polynomial calibration (`c0 + c1*mass + c2*mass^2 + ... + cn*mass^n`). In the *acqu* file you find the following string, e.g.:
 
     ##$HPCStr= < V1.0CHPCData  Order 10 vCoeff V1.0VectorDouble 11 -0.30899977070432588 0.00012359234583847467 1.493619815861809e-006 -2.7525708852997263e-009 2.2224914282887503e-012 -9.267322574910882e-016 1.4960981457711781e-019 3.0715708656370546e-023 -1.8530337885161092e-026 3.203442186133685e-030 -1.9959759254400677e-034  c2 -0.048940611526270571 c0 225.86975630715625 minMass 736.50266799999997 maxMass 3814.7214599999998 bUse 1 endCHPCData >
 
