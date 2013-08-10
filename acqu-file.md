@@ -47,6 +47,6 @@ The meaning of `c0` (`##$Hpcgc0`) and `c2` (`##$Hpcgc2`) is unknown.
 
 ## general information
 
-* `##$BYTORDA` the [endianness](http://en.wikipedia.org/wiki/Endianess) of fid file (`0`: little, `1`: big)
+* `##$BYTORDA` the [endianness](http://en.wikipedia.org/wiki/Endianess) of [[fid|fid-file]] file (`0`: little, `1`: big)
 
 See also: https://github.com/sgibb/readBrukerFlexData/blob/master/R/readAcquFile-functions.R
