@@ -45,8 +45,40 @@ The support for HPC isn't fully compatible yet. It seems that the calibration is
 
 The meaning of `c0` (`##$Hpcgc0`) and `c2` (`##$Hpcgc2`) is unknown.
 
+## LIFT values
+
+* `##$Lift1` unknown
+* `##$Lift2` unknown
+* `##$TLift` unknown
+
 ## general information
 
 * `##$BYTORDA` the [endianness](http://en.wikipedia.org/wiki/Endianess) of [[fid|fid-file]] file (`0`: little, `1`: big)
+* `##$AQ_DATE` acquisition date
+* `##$DATE` same as `##$AQ_DATE` but often only `0`
+* `##$AQ_mod` acquisition mode (`0` = qf; `1` = qsim; `2` = qseq)
+* `##$AQOP_m` acquisition operator mode (`0` = LINEAR; `1` = REFLECTOR)
+* `##$ATTEN` laser beam attenuation
+* `##$CMT1 .. ##$CMT4` comments
+* `##$DEFLON` deflection ON/OFF (`yes`/`no`)
+* `##$DIGTYP` type of digitizer (`0` = unknown; `1` = Lecroy LSA1000; `2` = Acqiris DP105; `3` = Acqiris DP110; `4` = Acqiris DP211; `5` = Acqiris DP240; `6` = Acqiris AP200; `7` = Acqiris AP240; `8` = Acqiris DC440; `9` = Acqiris DC282; `10` = Acqiris Unknown subtype; `11` = Gage; `12` = Simulator; `13` = Lecroy WaveRunner; `14` = Acqiris U1084A; `15` = NI 5154; `16` = LeCroy LSA2000; `17` = Acqiris DP1400; `18` = NI 5155; `19` = Bruker BD0G5)
+* `##$DPMASS` deflection pulser mass
+* `##$FCVer` Version of Bruker Daltonics FlexControl software
+* `##$ID_raw` spectrum id
+* `##$INSTRUM` instrument/device e.g. AUTOFLEX
+* `##$InstrID` ID of mass spectrometer
+* `##$InstTyp` instrument type
+* `##$Masserr` initial mass error in ppm
+* `##$NoSHOTS` number of applied laser shots
+* `##$PATCHNO` sample postion on target
+* `##$PATH` original file path (on Bruker *flex series controller PC)
+* `##$REPHZ` laser repetition rate in Hz
+* `##$SPOTNO` same as `##$PATCHNO` (in older files often empty)
+* `##$SPType` spectrum type (`0` = TOF; `1` = PSD; `2` = LIFT; `3` = PSDSegment)
+* `##$TgIDS` target ids
+* `##$TgCount` number of measurements with this target
+* `##$TgSer` target serial number
+* `##$TgTyp` target type number
+
 
 See also: https://github.com/sgibb/readBrukerFlexData/blob/master/R/readAcquFile-functions.R
