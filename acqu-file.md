@@ -67,7 +67,7 @@ The meaning of `c0` (`##$Hpcgc0`) and `c2` (`##$Hpcgc2`) is unknown.
 * `##$ID_raw` spectrum id
 * `##$INSTRUM` instrument/device e.g. AUTOFLEX
 * `##$InstrID` ID of mass spectrometer
-* `##$InstTyp` instrument type
+* `##$InstTyp` instrument type (`0` = autoflex; `1` = ultraflex; `2` = ultraflexTOF/TOF; `3` = reflex; `4` = biflex; `5` = omniflex; `6` = genoflex; `7` = massarray; `8` = autoflexTOF/TOF; `9` = microflex; `10` = MT10) 
 * `##$Masserr` initial mass error in ppm
 * `##$NoSHOTS` number of applied laser shots
 * `##$PATCHNO` sample postion on target
